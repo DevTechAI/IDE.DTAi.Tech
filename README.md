@@ -4,7 +4,7 @@ DevTechAi.Org IDE is the macOS compatible software for [DevTechAi.Org](https://w
 
 ## Download
 
-Download the IDE app from [v1.0.0](https://github.com/DevTechAI/IDE.DTAi.Tech/releases/tag/v1.0.0).
+Download the MacOS Silicon IDE app from [v1.0.0](https://github.com/DevTechAI/IDE.DTAi.Tech/releases/tag/v1.0.0).
 
 ## Download and Open the app
 
