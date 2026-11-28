@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" preserveAspectRatio="xMaxYMid slice">
+  <defs>
+    <linearGradient id="dtaNavy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b3a7a"/>
+      <stop offset="0.55" stop-color="#0d1f4d"/>
+      <stop offset="1" stop-color="#081538"/>
+    </linearGradient>
+    <linearGradient id="dtaOrange" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb347" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#ffa53a"/>
+      <stop offset="1" stop-color="#f07d12"/>
+    </linearGradient>
+    <linearGradient id="dtaMaroon" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#6d0c1c"/>
+      <stop offset="1" stop-color="#a3172b"/>
+    </linearGradient>
+    <linearGradient id="dtaSheen" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="dtaWaveLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#ffffff" stop-opacity="0.6"/>
+      <stop offset="0.65" stop-color="#ffb347" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#f28c1b" stop-opacity="0.4"/>
+    </linearGradient>
+    <clipPath id="dtaNavyClip">
+      <path d="M1410 0 C1290 180 1140 390 900 530 C700 645 480 705 260 760 L1440 760 L1440 0 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#8d99b8" stroke-width="1" fill="none" opacity="0.7">
+    <path d="M0 40 H120 L150 70 H260"/>
+    <path d="M0 78 H90 L118 106 H200 L222 128 H300"/>
+    <path d="M0 116 H60 L84 140 H150"/>
+    <path d="M40 0 V24 L64 48 V150"/>
+    <path d="M180 0 V30 L200 50 H340"/>
+    <path d="M0 170 H40 L64 194 H110"/>
+  </g>
+  <g fill="#8d99b8">
+    <circle cx="260" cy="70" r="3"/>
+    <circle cx="300" cy="128" r="3"/>
+    <circle cx="150" cy="140" r="3"/>
+    <circle cx="64" cy="150" r="3"/>
+    <circle cx="340" cy="50" r="3"/>
+    <circle cx="110" cy="194" r="3"/>
+  </g>
+  <circle cx="12" cy="250" r="4" fill="#f28c1b"/>
+  <circle cx="30" cy="292" r="3" fill="#a3172b"/>
+  <path d="M1410 0 C1290 180 1140 390 900 530 C700 645 480 705 260 760 L1440 760 L1440 0 Z" fill="url(#dtaNavy)"/>
+  <path d="M1410 0 C1290 180 1140 390 900 530 C700 645 480 705 260 760" stroke="url(#dtaSheen)" stroke-width="10" fill="none"/>
+  <g clip-path="url(#dtaNavyClip)" fill="none" stroke-linecap="round">
+    <g transform="rotate(-24 1150 330)">
+      <path d="M600 80 q60 -40 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" stroke="url(#dtaWaveLine)" stroke-width="1.6"/>
+      <path d="M600 130 q60 -50 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="0.1 10"/>
+      <path d="M600 180 q60 -46 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" stroke="url(#dtaWaveLine)" stroke-width="2"/>
+      <path d="M600 230 q60 -60 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" stroke="url(#dtaWaveLine)" stroke-width="1.6"/>
+      <path d="M600 280 q60 -64 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" stroke="#ffb347" stroke-width="3" stroke-dasharray="0.1 9"/>
+      <path d="M600 330 q60 -54 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" stroke="url(#dtaWaveLine)" stroke-width="2.2"/>
+      <path d="M600 380 q60 -50 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="0.1 11"/>
+      <path d="M600 430 q60 -62 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" stroke="url(#dtaWaveLine)" stroke-width="1.6"/>
+      <path d="M600 480 q60 -40 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" stroke="url(#dtaWaveLine)" stroke-width="2"/>
+      <path d="M600 530 q60 -48 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" stroke="#ffb347" stroke-width="2.6" stroke-dasharray="0.1 10"/>
+      <path d="M600 580 q60 -44 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" stroke="url(#dtaWaveLine)" stroke-width="1.6"/>
+    </g>
+    <g fill="#ffb347">
+      <circle cx="1180" cy="210" r="2.2"/>
+      <circle cx="1270" cy="190" r="1.8"/>
+      <circle cx="1350" cy="170" r="2.4" fill="#f28c1b"/>
+      <circle cx="1250" cy="350" r="2.2"/>
+      <circle cx="1340" cy="360" r="1.9" fill="#f28c1b"/>
+      <circle cx="1190" cy="440" r="1.8"/>
+      <circle cx="1290" cy="450" r="2.1" fill="#f28c1b"/>
+      <circle cx="1370" cy="440" r="1.7"/>
+    </g>
+    <g fill="#ffffff">
+      <circle cx="1230" cy="260" r="1.4"/>
+      <circle cx="1310" cy="240" r="1.2"/>
+      <circle cx="1390" cy="230" r="1.4"/>
+      <circle cx="1200" cy="320" r="1.6"/>
+      <circle cx="1300" cy="310" r="1.4"/>
+      <circle cx="1380" cy="300" r="1.2"/>
+      <circle cx="1240" cy="420" r="1.2"/>
+      <circle cx="1330" cy="410" r="1.4"/>
+    </g>
+    <g fill="none" stroke="#ffb347" stroke-opacity="0.25" stroke-width="0.8">
+      <path d="M1180 210 L1270 190 L1350 170 L1420 150"/>
+      <path d="M1250 350 L1340 360 L1415 340"/>
+      <path d="M1190 440 L1290 450 L1370 440"/>
+      <path d="M1270 190 L1250 350 L1290 450"/>
+    </g>
+  </g>
+  <path d="M330 760 C700 680 1060 600 1440 450 L1440 490 C1080 630 740 715 440 760 Z" fill="url(#dtaOrange)"/>
+  <path d="M760 760 C1040 690 1270 610 1440 545 L1440 760 Z" fill="url(#dtaMaroon)"/>
+</svg>

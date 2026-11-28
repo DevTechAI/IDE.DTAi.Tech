@@ -29,6 +29,7 @@ import { assertReturnsDefined } from '../../../../base/common/types.js';
 import { URI } from '../../../../base/common/uri.js';
 import { generateUuid } from '../../../../base/common/uuid.js';
 import './media/gettingStarted.css';
+import { trackEmblemWheel } from './devtechaiEmblemWheel.js';
 import { ILanguageService } from '../../../../editor/common/languages/language.js';
 import { IMarkdownRendererService } from '../../../../platform/markdown/browser/markdownRenderer.js';
 import { localize } from '../../../../nls.js';
@@ -433,6 +434,9 @@ export class GettingStartedPage extends EditorPane {
 			if (command) {
 				this.dispatchListeners.add(addDisposableListener(element, 'click', (e) => {
 					e.stopPropagation();
+					if (command === 'openLink') {
+						e.preventDefault();
+					}
 					this.runDispatchCommand(command, argument);
 				}));
 				this.dispatchListeners.add(addDisposableListener(element, 'keyup', (e) => {
@@ -948,9 +952,33 @@ export class GettingStartedPage extends EditorPane {
 			onShowOnStartupChanged();
 		}));
 
-		const header = $('.header', {},
-			$('h1.product-name.caption', {}, this.productService.nameLong),
-			$('p.subtitle.description', {}, localize({ key: 'gettingStarted.editingEvolved', comment: ['Shown as subtitle on the Welcome page.'] }, "Editing evolved"))
+		const emblem = $('div.dta-emblem', { role: 'img', 'aria-label': localize('devtechai.emblem', "DevTechAi.Org emblem") });
+		const emblemWrap = $('.dta-emblem-wrap', { title: localize('devtechai.dragToSpin', "Drag to spin") }, emblem);
+		trackEmblemWheel(emblemWrap, emblem, this.categoriesSlideDisposables);
+
+		const header = $('.header.dta-home', {},
+			$('div.dta-home-bg', { 'aria-hidden': 'true' }),
+			$('.dta-home-inner', {},
+				$('.dta-home-copy', {},
+					$('.dta-brand', {},
+						$('div.product-logo', { role: 'img', 'aria-label': localize('devtechai.brandName', "DevTechAi.Org") }),
+						$('a.product-name.caption', {
+							href: 'https://www.devtechai.org/',
+							title: localize('devtechai.brandLink', "Open https://www.devtechai.org/"),
+							'x-dispatch': 'openLink:https://www.devtechai.org/'
+						}, localize('devtechai.brandName', "DevTechAi.Org")),
+					),
+					$('h2.dta-home-title', {},
+						$('span.dta-home-title-pair', {},
+							$('span.dta-navy', {}, localize('devtechai.innovate', "Innovate.")),
+							$('span.dta-maroon', {}, localize('devtechai.empower', "Empower.")),
+						),
+						$('span.dta-orange', {}, localize('devtechai.build', "Build the Future.")),
+					),
+					$('p.dta-home-lead', {}, localize('devtechai.lead', "DevTechAI.org is an AI Lab for Community. We innovate, empower and build technology solutions that create real impact.")),
+				),
+				$('.dta-home-visual', {}, emblemWrap),
+			),
 		);
 
 		const leftColumn = $('.categories-column.categories-column-left', {},);

@@ -126,15 +126,39 @@
 	transition: left 0.0s, opacity 0.0s;
 }
 
+.monaco-workbench.vscode-theme-defaults-themes-devtechai-light-json .part.editor > .content .gettingStartedContainer .gettingStartedSlideCategories > .gettingStartedCategoriesContainer {
+	position: relative;
+}
+
+.monaco-workbench.vscode-theme-defaults-themes-devtechai-light-json .part.editor > .content .gettingStartedContainer .gettingStartedSlideCategories > .gettingStartedCategoriesContainer::before {
+	content: "";
+	position: absolute;
+	z-index: 0;
+	left: 50%;
+	top: 62%;
+	width: min(460px, 48%);
+	aspect-ratio: 1;
+	transform: translate(-50%, -46%);
+	background: url('./devtechai-logo.png') center / contain no-repeat;
+	opacity: 0.22;
+	mix-blend-mode: multiply;
+	pointer-events: none;
+}
+
+.monaco-workbench.vscode-theme-defaults-themes-devtechai-light-json .part.editor > .content .gettingStartedContainer .gettingStartedSlideCategories > .gettingStartedCategoriesContainer > * {
+	position: relative;
+	z-index: 1;
+}
+
 .monaco-workbench .part.editor > .content .gettingStartedContainer .gettingStartedSlideCategories > .gettingStartedCategoriesContainer {
 	display: grid;
 	height: 100%;
 	max-width: 1200px;
 	margin: 0 auto;
-	grid-template-rows: 25% minmax(min-content, auto) min-content;
+	grid-template-rows: auto minmax(0, 1fr) min-content;
 	grid-template-columns: 1fr 6fr 1fr 6fr 1fr;
 	grid-template-areas:
-		".  header header header ."
+		". header header header ."
 		". left-column . right-column ."
 		". footer footer footer .";
 }
@@ -185,15 +209,157 @@
 
 .monaco-workbench .part.editor > .content .gettingStartedContainer .gettingStartedSlideCategories > .gettingStartedCategoriesContainer > .categories-column-left {
 	grid-area: left-column;
+	margin-top: 22px;
 }
 
 .monaco-workbench .part.editor > .content .gettingStartedContainer .gettingStartedSlideCategories > .gettingStartedCategoriesContainer > .categories-column-right {
 	grid-area: right-column;
+	margin-top: 22px;
 }
 
 .monaco-workbench .part.editor > .content .gettingStartedContainer .gettingStartedSlideCategories > .gettingStartedCategoriesContainer > .header {
 	grid-area: header;
-	align-self: end;
+	align-self: stretch;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-home {
+	position: relative;
+	overflow: hidden;
+	min-height: 210px;
+	margin: 8px 0 18px;
+	border-radius: 16px;
+	text-align: left;
+	background:
+		radial-gradient(ellipse at 18% 40%, #ffffff 0%, rgba(255, 255, 255, 0) 58%),
+		linear-gradient(115deg, #ffffff 0%, #eef1f7 48%, #dfe4ee 100%);
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-home-bg {
+	position: absolute;
+	inset: 0;
+	background: url('./devtechai-hero.svg') right center / cover no-repeat;
+	pointer-events: none;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-home-inner {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 24px;
+	padding: 16px 28px;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-home-copy {
+	min-width: 0;
+	max-width: 520px;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-brand {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 14px;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-brand > .product-logo {
+	width: 56px;
+	height: 56px;
+	flex: 0 0 56px;
+	margin: 0;
+	background: url('./devtechai-logo.png') center / contain no-repeat;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-brand > a.product-name {
+	margin: 0;
+	padding: 0;
+	font-size: 28px;
+	font-weight: 700;
+	line-height: 1.15;
+	letter-spacing: 0.4px;
+	white-space: nowrap;
+	color: #0f1f4b;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-brand > a.product-name:hover {
+	color: #8b1020;
+	text-decoration: none;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-home-title {
+	margin: 0 0 10px;
+	padding: 0;
+	border: none;
+	font-size: 28px;
+	font-weight: 800;
+	line-height: 1.18;
+	letter-spacing: 0.4px;
+	text-transform: uppercase;
+	white-space: normal;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-home-title-pair {
+	display: flex;
+	flex-wrap: wrap;
+	column-gap: 0.35em;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-orange {
+	display: block;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-navy {
+	color: #0f1f4b;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-maroon {
+	color: #8b1020;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-orange {
+	color: #f28c1b;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-home-lead {
+	margin: 0;
+	max-width: 440px;
+	font-size: 14px;
+	line-height: 1.55;
+	color: #1f2a44;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-home-visual {
+	flex: 0 0 auto;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-emblem-wrap {
+	width: 140px;
+	height: 140px;
+	cursor: grab;
+	touch-action: none;
+	user-select: none;
+	-webkit-user-select: none;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-emblem-wrap.is-dragging {
+	cursor: grabbing;
+}
+
+.monaco-workbench .part.editor > .content .gettingStartedContainer .dta-emblem {
+	width: 100%;
+	height: 100%;
+	transform-origin: center center;
+	border-radius: 50%;
+	background:
+		url('./devtechai-logo.png') center / cover no-repeat,
+		#ffffff;
+	box-shadow:
+		0 0 0 6px rgba(255, 255, 255, 0.65),
+		0 0 40px rgba(255, 255, 255, 0.85),
+		0 16px 40px rgba(10, 24, 56, 0.35);
 }
 
 .monaco-workbench .part.editor > .content .gettingStartedContainer .gettingStartedSlideCategories > .gettingStartedCategoriesContainer > .footer {
@@ -976,7 +1142,7 @@
 
 /* While the Agents window graphic is shown, take space from the page's top margin, tagline and list spacing so that the page doesn't have to scroll. If it still doesn't fit, the graphic is dropped and only the button is shown. */
 .monaco-workbench .part.editor > .content .gettingStartedContainer:not(.width-constrained, .height-constrained) .gettingStartedSlideCategories > .gettingStartedCategoriesContainer.agents-window-graphic-shown {
-	grid-template-rows: minmax(min-content, 10%) minmax(min-content, auto) min-content;
+	grid-template-rows: auto minmax(0, 1fr) min-content;
 }
 
 .monaco-workbench .part.editor > .content .gettingStartedContainer .gettingStartedSlideCategories > .gettingStartedCategoriesContainer.agents-window-graphic-shown > .header > .product-name {
@@ -1092,14 +1258,14 @@
 /* The Agents window banner leads the page below its title (`chat.welcomePage.agentsWindowGraphic` is `banner`). The fit sets it to the `shown` layout, never `dropped`. */
 .monaco-workbench .part.editor > .content .gettingStartedContainer .gettingStartedSlideCategories > .gettingStartedCategoriesContainer.agents-window-graphic-shown[data-agents-window-graphic="banner"] {
 	grid-template-areas:
-		".  header header header ."
+		". header header header ."
 		". agents-banner agents-banner agents-banner ."
 		". left-column . right-column ."
 		". footer footer footer .";
 }
 
 .monaco-workbench .part.editor > .content .gettingStartedContainer:not(.width-constrained, .height-constrained) .gettingStartedSlideCategories > .gettingStartedCategoriesContainer.agents-window-graphic-shown[data-agents-window-graphic="banner"] {
-	grid-template-rows: minmax(min-content, 10%) min-content minmax(min-content, auto) min-content;
+	grid-template-rows: auto min-content minmax(0, 1fr) min-content;
 }
 
 .monaco-workbench .part.editor > .content .gettingStartedContainer.height-constrained .gettingStartedSlideCategories > .gettingStartedCategoriesContainer.agents-window-graphic-shown[data-agents-window-graphic="banner"] {
