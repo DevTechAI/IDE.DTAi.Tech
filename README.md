@@ -8,10 +8,6 @@ Download the IDE app from [v1.0.0](https://github.com/DevTechAI/IDE.DTAi.Tech/re
 
 ## Download and Open the app
 
-## Welcome page
-
-The home page shows the DevTechAi seal beside **DevTechAi.Org**. That name opens https://www.devtechai.org/. Drag the seal to spin it clockwise or counter-clockwise.
-
 ## Color theme
 
 **DevTechAi Light** is the default theme. It uses the navy, maroon, and orange colors from the DevTechAi.Org home page. Switch themes from the Command Palette with **Preferences: Color Theme**.
