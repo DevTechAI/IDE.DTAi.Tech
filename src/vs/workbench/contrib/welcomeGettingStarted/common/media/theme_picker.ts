@@ -16,7 +16,7 @@ export default () => `
 		</checkbox>
 		<checkbox when-checked="setTheme:${ThemeSettingDefaults.COLOR_THEME_LIGHT}" checked-on="config.workbench.colorTheme == '${ThemeSettingDefaults.COLOR_THEME_LIGHT}'">
 			<img width="200" src="./light.png"/>
-			${escape(localize('light', "Light Modern"))}
+			${escape(localize('light', "DevTechAi Light"))}
 		</checkbox>
 	</div>
 	<div class="theme-picker-row">
