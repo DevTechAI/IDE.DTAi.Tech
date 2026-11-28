@@ -1,19 +1,12 @@
 # DevTechAi.Org IDE
 
-DevTechAi.Org IDE is the macOS editor for [DevTechAi.Org](https://www.devtechai.org/). The app name is **DevTechAi.Org IDE**.
+DevTechAi.Org IDE is the macOS compatible software for [DevTechAi.Org](https://www.devtechai.org/). The app name is **DevTechAi.Org IDE**.
 
 ## Download
 
 Download the IDE app from [v1.0.0](https://github.com/DevTechAI/IDE.DTAi.Tech/releases/tag/v1.0.0).
 
-## Open the app
-
-On first launch, macOS may block the unsigned app. In Terminal:
-
-```bash
-xattr -cr "/path/to/DevTechAi.Org IDE.app"
-open "/path/to/DevTechAi.Org IDE.app"
-```
+## Download and Open the app
 
 ## Welcome page
 
